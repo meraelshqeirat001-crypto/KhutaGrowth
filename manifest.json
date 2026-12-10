@@ -1,0 +1,22 @@
+{
+  "name": "KhutaGrowth | خطى النمو",
+  "short_name": "KhutaGrowth",
+  "description": "Developmental milestones, play, sleep and early concern tracking for children aged 1–5 years.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f8f7",
+  "theme_color": "#197f75",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
